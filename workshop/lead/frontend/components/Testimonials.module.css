@@ -1,0 +1,60 @@
+.testimonials {
+  padding: calc(3 * var(--spacing-unit));
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.heading {
+  margin-bottom: calc(2 * var(--spacing-unit));
+  font-size: 2rem;
+  color: var(--text-color);
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: calc(2 * var(--spacing-unit));
+}
+
+.card {
+  background: white;
+  padding: calc(2 * var(--spacing-unit));
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.quote {
+  font-size: 1rem;
+  font-style: italic;
+  margin-bottom: var(--spacing-unit);
+  color: #555;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-unit);
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.name {
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.role {
+  font-size: 0.875rem;
+  color: #888;
+}

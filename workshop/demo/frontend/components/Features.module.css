@@ -1,0 +1,34 @@
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: calc(2 * var(--spacing-unit));
+  padding: calc(3 * var(--spacing-unit));
+  background-color: var(--bg-color);
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: calc(2 * var(--spacing-unit));
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-unit);
+  color: var(--primary-color);
+}
+
+.title {
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-unit);
+  color: var(--text-color);
+}
+
+.description {
+  color: #666;
+  line-height: 1.6;
+}

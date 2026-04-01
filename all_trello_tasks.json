@@ -1,0 +1,1042 @@
+{
+  "crews": {
+    "TechTeam3": {
+      "lead": "TechTeam3 Lead",
+      "color": "orange",
+      "tasks": [
+        {
+          "name": "Jest + React Testing Library setup",
+          "due": "2026-03-31T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Playwright E2E test framework",
+          "due": "2026-03-31T05:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Cross-browser testing matrix",
+          "due": "2026-03-31T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Accessibility audits (WCAG 2.1)",
+          "due": "2026-03-31T10:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Security scanning (OWASP ZAP, dependency audit)",
+          "due": "2026-03-31T12:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Coverage reports & integration into CI",
+          "due": "2026-03-31T13:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Write core E2E tests (register, create, edit, publish)",
+          "due": "2026-03-31T19:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Cross-browser testing (Chrome, Firefox, Safari, Edge)",
+          "due": "2026-03-31T22:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Mobile responsiveness final",
+          "due": "2026-04-01T00:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Accessibility audit (WCAG 2.1 AA)",
+          "due": "2026-04-01T02:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Security scan (npm audit, XSS scan)",
+          "due": "2026-04-01T04:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Full regression suite (all E2E tests)",
+          "due": "2026-04-01T14:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Fix any regression failures",
+          "due": "2026-04-01T16:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Final accessibility report (WCAG AA compliance)",
+          "due": "2026-04-01T17:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Final security scan (Snyk, npm audit)",
+          "due": "2026-04-01T18:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Tech_Integration": {
+      "lead": "Tech-integration",
+      "color": "pink",
+      "tasks": [
+        {
+          "name": "API versioning strategy (v1 prefix)",
+          "due": "2025-04-03T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Standardize error response format (JSON schema)",
+          "due": "2025-04-03T10:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Health check endpoints for all services",
+          "due": "2025-04-03T12:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Implement circuit breaker pattern (Opossum)",
+          "due": "2025-04-03T14:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "TechDocs": {
+      "lead": "Tech-docs",
+      "color": "lime",
+      "tasks": [
+        {
+          "name": "Write production deployment guide",
+          "due": "2025-04-04T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Write troubleshooting guide (common issues)",
+          "due": "2025-04-04T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Create changelog template & maintain",
+          "due": "2025-04-04T02:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Generate API reference from OpenAPI specs",
+          "due": "2025-04-04T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Write user onboarding tutorial (step-by-step)",
+          "due": "2025-04-04T10:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Document CI/CD pipeline flow",
+          "due": "2025-04-04T12:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "TechDevOps": {
+      "lead": "Tech-devops",
+      "color": "teal",
+      "tasks": [
+        {
+          "name": "Setup Prometheus + Grafana monitoring",
+          "due": "2025-04-03T10:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Configure log aggregation (ELK or Loki)",
+          "due": "2025-04-03T12:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Setup alerting rules (Slack/Telegram)",
+          "due": "2025-04-03T14:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Create backup verification script (test restore)",
+          "due": "2025-04-03T16:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Prepare production rollback scripts",
+          "due": "2025-04-03T18:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "FreelanceLead": {
+      "lead": "freelance-lead",
+      "color": "sky",
+      "tasks": [
+        {
+          "name": "Create daily status report template",
+          "due": "2025-04-02T02:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Setup Telegram bot for sprint alerts",
+          "due": "2025-04-02T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Coordinate shift handover schedule",
+          "due": "2025-04-02T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Manage stakeholder communications",
+          "due": "2025-04-02T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Compile final sprint summary report",
+          "due": "2025-04-04T18:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Infrastructure": {
+      "lead": "TechTeam1",
+      "color": "orange",
+      "tasks": [
+        {
+          "name": "Setup husky git hooks for lint-staged",
+          "due": "2025-04-02T05:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Configure commitlint for conventional commits",
+          "due": "2025-04-02T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Add CI pipeline for PR checks (lint, test)",
+          "due": "2025-04-02T07:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Setup code coverage reporting in CI",
+          "due": "2025-04-02T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Add Docker multi-stage build for production",
+          "due": "2025-04-02T09:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Create health check endpoint in Next.js",
+          "due": "2025-04-02T10:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Setup environment-specific configs (dev, staging, prod)",
+          "due": "2025-04-02T11:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Configure PM2 ecosystem file (cluster mode)",
+          "due": "2025-04-02T12:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Write PowerShell module for common deploy tasks",
+          "due": "2025-04-03T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Add automated DB migration script",
+          "due": "2025-04-03T08:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Alpha": {
+      "lead": "DevA1",
+      "color": "red",
+      "tasks": [
+        {
+          "name": "MongoDB connection + User schema",
+          "due": "2026-03-31T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Registration API (email + password)",
+          "due": "2026-03-31T03:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Login API (JWT)",
+          "due": "2026-03-31T04:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Protected routes middleware",
+          "due": "2026-03-31T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Rate limiting (Redis)",
+          "due": "2026-03-31T06:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Seed superadmin user",
+          "due": "2026-03-31T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Google OAuth integration",
+          "due": "2026-03-31T13:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Email verification (optional)",
+          "due": "2026-03-31T14:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Password reset flow",
+          "due": "2026-03-31T15:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "User profile page",
+          "due": "2026-03-31T16:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Payment integration (Stripe checkout)",
+          "due": "2026-03-31T19:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Webhook handler",
+          "due": "2026-03-31T20:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Subscription management",
+          "due": "2026-03-31T21:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Payment error handling",
+          "due": "2026-04-01T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Email templates (welcome, reset, invoice)",
+          "due": "2026-04-01T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "API rate limiting fine-tune",
+          "due": "2026-04-01T08:30:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Beta": {
+      "lead": "DevB1",
+      "color": "green",
+      "tasks": [
+        {
+          "name": "Component library scaffolding",
+          "due": "2026-03-31T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Button component",
+          "due": "2026-03-31T02:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Input component",
+          "due": "2026-03-31T02:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Card component",
+          "due": "2026-03-31T03:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Modal component",
+          "due": "2026-03-31T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Alert component",
+          "due": "2026-03-31T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Badge component",
+          "due": "2026-03-31T04:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Container layout",
+          "due": "2026-03-31T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Grid layout",
+          "due": "2026-03-31T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Flex layout",
+          "due": "2026-03-31T06:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Section layout",
+          "due": "2026-03-31T07:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Header component (responsive, navigation)",
+          "due": "2026-03-31T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Footer component",
+          "due": "2026-03-31T08:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Hero section (text, image, video backgrounds)",
+          "due": "2026-03-31T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Features & Benefits grid",
+          "due": "2026-03-31T10:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Testimonials carousel",
+          "due": "2026-03-31T11:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Pricing tables (tiered, toggle)",
+          "due": "2026-03-31T12:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Contact forms (recaptcha, validation)",
+          "due": "2026-03-31T13:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "CTA variants",
+          "due": "2026-03-31T14:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Gallery & Portfolio grid (filter, lightbox)",
+          "due": "2026-03-31T15:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Newsletter signup (Mailchimp/convertkit)",
+          "due": "2026-03-31T16:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Countdown timer (event launch)",
+          "due": "2026-03-31T17:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Video embed component (YouTube, Vimeo)",
+          "due": "2026-03-31T18:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Accordion & Tabs",
+          "due": "2026-03-31T19:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Map integration (Google Maps)",
+          "due": "2026-03-31T20:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Stats & Metrics display",
+          "due": "2026-03-31T21:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Blog post components (list, grid, single)",
+          "due": "2026-03-31T22:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Social media share buttons",
+          "due": "2026-03-31T23:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Progress bars & loading indicators",
+          "due": "2026-04-01T00:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "File upload preview",
+          "due": "2026-04-01T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Date picker (advanced)",
+          "due": "2026-04-01T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Color picker (advanced)",
+          "due": "2026-04-01T04:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Rich text editor (advanced)",
+          "due": "2026-04-01T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Component theming (CSS variables)",
+          "due": "2026-04-01T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Accessibility (ARIA)",
+          "due": "2026-04-01T08:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Component documentation (Storybook)",
+          "due": "2026-04-01T09:30:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Gamma": {
+      "lead": "DevG1",
+      "color": "blue",
+      "tasks": [
+        {
+          "name": "Canvas setup with react-dnd backend",
+          "due": "2026-03-31T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Component palette sidebar (draggable items)",
+          "due": "2026-03-31T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Drop zones + selection",
+          "due": "2026-03-31T06:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Property panel (text, color, image)",
+          "due": "2026-03-31T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Save to MongoDB",
+          "due": "2026-03-31T08:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Responsive preview toggle",
+          "due": "2026-03-31T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Undo/Redo with state history",
+          "due": "2026-03-31T11:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template cloning & duplication",
+          "due": "2026-03-31T12:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Load page state from MongoDB",
+          "due": "2026-03-31T13:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Export to static HTML/CSS/JS",
+          "due": "2026-03-31T14:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Drag-and-drop validation (snap-to-grid, alignment)",
+          "due": "2026-03-31T15:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Real-time collaboration (optional stretch)",
+          "due": "2026-03-31T19:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Property panel advanced (all component props)",
+          "due": "2026-04-01T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Undo/redo full implementation",
+          "due": "2026-04-01T04:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template cloning",
+          "due": "2026-04-01T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Builder performance optimization",
+          "due": "2026-04-01T06:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Real-time preview improvements",
+          "due": "2026-04-01T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Export template JSON",
+          "due": "2026-04-01T08:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Builder UX polish (tooltips, loading, errors)",
+          "due": "2026-04-01T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Save/load reliability (edge cases)",
+          "due": "2026-04-01T10:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Undo/redo edge cases",
+          "due": "2026-04-01T11:30:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Delta": {
+      "lead": "DevD1",
+      "color": "purple",
+      "tasks": [
+        {
+          "name": "Template schema + CRUD API",
+          "due": "2026-03-30T21:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business template: Corporate",
+          "due": "2026-03-30T23:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business template: Agency",
+          "due": "2026-03-31T00:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business template: SaaS",
+          "due": "2026-03-31T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business template: Consulting",
+          "due": "2026-03-31T02:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business templates total 5",
+          "due": "2026-03-31T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business templates total 10",
+          "due": "2026-03-31T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Business templates total 15",
+          "due": "2026-03-31T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio template: Creative",
+          "due": "2026-03-31T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio template: Photography",
+          "due": "2026-03-31T10:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio template: Designer",
+          "due": "2026-03-31T11:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio template: Developer",
+          "due": "2026-03-31T12:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio templates total 8",
+          "due": "2026-03-31T13:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio templates total 12",
+          "due": "2026-03-31T15:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Portfolio templates total 15",
+          "due": "2026-03-31T17:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce template: Store",
+          "due": "2026-03-31T18:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce template: Product",
+          "due": "2026-03-31T19:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce template: Cart",
+          "due": "2026-03-31T20:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce template: Checkout",
+          "due": "2026-03-31T21:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce templates total 7",
+          "due": "2026-03-31T23:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce templates total 12",
+          "due": "2026-04-01T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Ecommerce templates total 15",
+          "due": "2026-04-01T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template preview generation",
+          "due": "2026-03-30T21:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Categorization + search",
+          "due": "2026-03-30T21:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Responsive testing across all templates",
+          "due": "2026-04-01T07:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "SEO basics: meta tags, Open Graph, structured data",
+          "due": "2026-04-01T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template preview generation (screenshots)",
+          "due": "2026-04-01T11:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template import/export",
+          "due": "2026-04-01T12:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template SEO optimization",
+          "due": "2026-04-01T17:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template performance (image sizes, code)",
+          "due": "2026-04-01T18:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template accessibility checks",
+          "due": "2026-04-01T19:30:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "Epsilon": {
+      "lead": "DevE1",
+      "color": "red",
+      "tasks": [
+        {
+          "name": "Dashboard layout + routing",
+          "due": "2026-03-31T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "User management (list, view) - superadmin only",
+          "due": "2026-03-31T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Page management (list own pages, CRUD)",
+          "due": "2026-03-31T08:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Settings page (basic)",
+          "due": "2026-03-31T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Audit log (basic)",
+          "due": "2026-03-31T10:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "User management CRUD (edit, ban, roles)",
+          "due": "2026-03-31T13:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Template management (approve, edit, delete, feature)",
+          "due": "2026-03-31T15:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Page management (settings, SEO, custom domain)",
+          "due": "2026-03-31T17:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Analytics dashboard (charts, stats)",
+          "due": "2026-03-31T20:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Export to HTML/PDF",
+          "due": "2026-03-31T22:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Settings (OAuth, SMTP, payment keys)",
+          "due": "2026-03-31T23:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Audit log complete (with impersonation tracking)",
+          "due": "2026-04-01T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Impersonation feature (superadmin)",
+          "due": "2026-04-01T03:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Analytics accuracy verification",
+          "due": "2026-04-01T17:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Export quality (HTML validation, PDF)",
+          "due": "2026-04-01T18:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Settings security (encrypt stored keys)",
+          "due": "2026-04-01T19:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Audit log completeness",
+          "due": "2026-04-01T20:30:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "TechTeam1": {
+      "lead": "TechTeam1 Lead",
+      "color": "orange",
+      "tasks": [
+        {
+          "name": "Windows Server 2025 VPS provisioning",
+          "due": "2026-03-31T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Install Node.js, Docker (MongoDB+Redis)",
+          "due": "2026-03-31T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Configure IIS + ARR + URL Rewrite",
+          "due": "2026-03-31T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "SSL via Let's Encrypt",
+          "due": "2026-03-31T09:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "PM2-windows-startup",
+          "due": "2026-03-31T09:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "CI/CD pipeline (GitHub Actions)",
+          "due": "2026-03-31T11:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Test deployment on Windows VM",
+          "due": "2026-03-31T23:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Write deployment scripts (PowerShell)",
+          "due": "2026-04-01T01:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "CI/CD finalize (auto-deploy)",
+          "due": "2026-04-01T03:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Monitoring setup (PM2 monit, alerts)",
+          "due": "2026-04-01T05:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Load balancer config (if needed)",
+          "due": "2026-04-01T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Final Windows deployment dry-run (staging)",
+          "due": "2026-04-01T08:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Production deployment plan final",
+          "due": "2026-04-01T09:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Monitoring alerts configured (Telegram/Slack)",
+          "due": "2026-04-01T11:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Failover plan (backup VPS)",
+          "due": "2026-04-01T12:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    },
+    "TechTeam2": {
+      "lead": "TechTeam2 Lead",
+      "color": "orange",
+      "tasks": [
+        {
+          "name": "MongoDB indexes",
+          "due": "2026-03-31T04:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Redis cache strategy",
+          "due": "2026-03-31T05:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Connection pooling",
+          "due": "2026-03-31T05:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Backup script",
+          "due": "2026-03-31T06:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "MongoDB optimization (indexes, aggregation)",
+          "due": "2026-03-31T21:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Redis caching implementation",
+          "due": "2026-03-31T23:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Performance tuning (queries)",
+          "due": "2026-04-01T01:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Backup/restore testing",
+          "due": "2026-04-01T02:30:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Database backup test (restore from backup)",
+          "due": "2026-04-01T18:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Query performance profiling",
+          "due": "2026-04-01T19:00:00+07:00",
+          "list": "Backlog"
+        },
+        {
+          "name": "Redis cache hit rate optimization",
+          "due": "2026-04-01T20:00:00+07:00",
+          "list": "Backlog"
+        }
+      ]
+    }
+  }
+}

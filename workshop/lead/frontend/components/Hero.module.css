@@ -1,0 +1,56 @@
+.hero {
+  position: relative;
+  height: 80vh;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+  padding: calc(2 * var(--spacing-unit));
+  max-width: 800px;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-unit);
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  margin-bottom: calc(2 * var(--spacing-unit));
+  opacity: 0.9;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: var(--spacing-unit) calc(2 * var(--spacing-unit));
+  background-color: var(--primary-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--secondary-color);
+}

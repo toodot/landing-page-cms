@@ -1,0 +1,26 @@
+[
+  {
+    "id": "adverra_premium_addfriend2",
+    "name": "เพิ่มเพื่อนอัตโนมัติด้วย ID"
+  },
+  {
+    "id": "adverra_premium_broadcastline",
+    "name": "404 Not Found"
+  },
+  {
+    "id": "adverra_premium_get_comments",
+    "name": "premium get comments"
+  },
+  {
+    "id": "adverra_premium_get_feed",
+    "name": "ดึงข้อมูล Feed"
+  },
+  {
+    "id": "adverra_premium_get_inbox",
+    "name": "premium get inbox"
+  },
+  {
+    "id": "adverra_vip_broadcastbylabels",
+    "name": "ส่งข้อความบรอดแคสต์แฟนเพจ"
+  }
+]

@@ -1,0 +1,63 @@
+.footer {
+  background-color: #333;
+  color: white;
+  padding: calc(3 * var(--spacing-unit));
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-unit);
+}
+
+.brand {
+  flex: 1;
+  min-width: 200px;
+}
+
+.company {
+  margin: 0 0 var(--spacing-unit) 0;
+  font-size: 1.5rem;
+}
+
+.copyright {
+  color: #aaa;
+  font-size: 0.875rem;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-unit);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.link {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--primary-color);
+}
+
+.social {
+  display: flex;
+  gap: var(--spacing-unit);
+}
+
+.socialIcon {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 1.25rem;
+}
+
+.socialIcon:hover {
+  color: var(--primary-color);
+}

@@ -1,0 +1,114 @@
+.pricing {
+  padding: calc(3 * var(--spacing-unit));
+  background-color: var(--bg-color);
+  text-align: center;
+}
+
+.heading {
+  margin-bottom: calc(2 * var(--spacing-unit));
+  font-size: 2rem;
+  color: var(--text-color);
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: calc(2 * var(--spacing-unit));
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.plan {
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: calc(2 * var(--spacing-unit));
+  position: relative;
+  background: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plan:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.popular {
+  border-color: var(--primary-color);
+}
+
+.popularBadge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--primary-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.planName {
+  font-size: 1.5rem;
+  margin-bottom: var(--spacing-unit);
+  color: var(--text-color);
+}
+
+.price {
+  margin-bottom: var(--spacing-unit);
+}
+
+.currency {
+  font-size: 1.5rem;
+  vertical-align: top;
+}
+
+.amount {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.period {
+  color: #888;
+}
+
+.description {
+  color: #666;
+  margin-bottom: var(--spacing-unit);
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 calc(2 * var(--spacing-unit)) 0;
+  text-align: left;
+}
+
+.featureItem {
+  padding: var(--spacing-unit) 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #555;
+}
+
+.featureItem:last-child {
+  border-bottom: none;
+}
+
+.ctaButton {
+  width: 100%;
+  padding: calc(var(--spacing-unit) * 1.5);
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ctaButton:hover {
+  background-color: var(--secondary-color);
+}

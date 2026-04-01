@@ -1,0 +1,14 @@
+.video {
+  padding: calc(2 * var(--spacing-unit));
+  background-color: #000;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.videoElement {
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}

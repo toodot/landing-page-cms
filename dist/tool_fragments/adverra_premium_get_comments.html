@@ -1,0 +1,151 @@
+  <div id="content" class="min-h-screen flex items-center justify-center bg-black px-4 sm:px-6 lg:px-8">
+    <div class="relative px-8 py-10 w-full max-w-5xl">
+      <h2 class="text-2xl font-bold text-white text-center mb-6">ดึงข้อมูลคอมเมนต์ในโพสต์ วิดีโอ Live Reels ของ แฟนเพจ, กลุ่ม และโปรไฟล์</h2>
+
+      <!-- ส่วนกรองข้อมูลหลัก -->
+      <div class="rounded-lg p-6 glassmorphism text-white shadow-2xl max-w-md mx-auto">
+        <!-- ช่องใส่ลิงก์โพสต์หรือ ID โพสต์ -->
+        <div class="mb-4">
+          <label for="post-link-or-id" class="block text-base font-semibold mb-1">ใส่ลิงก์โพสต์หรือ ID โพสต์ ได้หมด สามารถใส่ได้หลายลิ้งหรือหลายID(หนึ่งโพสต์ต่อหนึ่งบรรทัด)</label>
+          <textarea id="post-link-or-id" placeholder="วางลิงก์โพสต์หรือป้อน ID โพสต์ที่นี่ หนึ่งโพสต์ต่อหนึ่งบรรทัด" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300" rows="10"></textarea>
+          <small class="text-gray-400 mt-1">คุณสามารถใส่หลายโพสต์ได้โดยใส่แต่ละโพสต์ในบรรทัดใหม่</small>
+        </div>
+
+        <!-- ส่วนเลือกช่วงวันที่ -->
+        <div class="flex flex-col sm:flex-row gap-4 mb-4">
+          <div class="w-full">
+            <label for="date-range-select" class="text-base font-semibold block mb-1">
+              หากเลือกช่วงเวลา (ระบบจะดึงข้อมูลจากวันที่ที่คอมเมนต์อัพเดทล่าสุด)
+            </label>
+            <select id="date-range-select" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+              <option value="all">ทั้งหมด</option>
+              <option value="today">วันนี้</option>
+              <option value="3_days">3 วัน</option>
+              <option value="7_days">7 วัน</option>
+              <option value="1_month">1 เดือน</option>
+              <option value="3_months">3 เดือน</option>
+              <option value="1_year">1 ปี</option>
+              <option value="5_years">5 ปี</option>
+              <option value="10_years">10 ปี</option>
+              <option value="custom">กำหนดเอง</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- ส่วนกรอกวันที่กำหนดเอง -->
+        <div class="flex flex-col sm:flex-row gap-4 mb-4 hidden" id="custom-date-inputs">
+          <div class="w-full">
+            <label for="start-date" class="text-base font-semibold block mb-1">วันที่เริ่มต้น</label>
+            <input id="start-date" type="text" placeholder="DD/MM/YYYY HH:MM" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+          </div>
+          <div class="w-full">
+            <label for="end-date" class="text-base font-semibold block mb-1">วันที่สิ้นสุด</label>
+            <input id="end-date" type="text" placeholder="DD/MM/YYYY HH:MM" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+          </div>
+        </div>
+
+        <!-- จำนวนที่ให้ดึง -->
+        <div class="flex flex-col sm:flex-row gap-4 mb-4">
+          <div class="w-full">
+            <label for="adverra_premium_get_comments_limit" class="text-base font-semibold block mb-1">จำนวนที่ให้ดึง</label>
+            <input id="adverra_premium_get_comments_limit" type="number" value="100000" min="1" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+          </div>
+        </div>
+
+        <!-- ตัวเลือกดึงคอมเมนต์ลูก -->
+        <div class="flex items-center mt-4">
+          <div class="py-2">
+            <div class="relative flex">
+              <input class="fetch-replies h-5 w-9 cursor-pointer rounded-full border-2 border-slate-200 bg-slate-200 p-1 after:absolute after:start-1 after:top-1 after:h-3 after:w-3 after:rounded-full after:bg-white after:transition-[all] checked:bg-none checked:after:start-5 focus:ring-0 focus:ring-offset-0 focus-visible:outline-none dark:border-slate-800 dark:bg-slate-700 after:dark:bg-slate-950 checked:dark:border-blue-600 checked:dark:bg-blue-600" type="checkbox" id="fetch-replies">
+              <label class="cursor-pointer ps-3" for="fetch-replies">
+                <span class="block text-sm font-medium text-slate-600 dark:text-slate-200">
+                  ดึงข้อมูลคอมเมนต์ลูกด้วย
+                </span>
+                <span class="block pt-1 text-xs text-slate-500 dark:text-white">
+                  หากเปิดสวิต ระบบจะดึงคอมเมนต์ลูกด้วย
+                </span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- ปุ่มดึงข้อมูลคอมเมนต์ -->
+        <div class="text-center mt-4">
+          <button id="fetch-comments" class="btn rounded-full bg-green-600 px-5 py-2 text-sm font-medium text-white hover:bg-green-800">
+            <i class="fas fa-download mr-2"></i> เริ่มดึงข้อมูลคอมเมนต์
+          </button>
+        </div>
+      </div>
+	  
+      <div class="glassmorphism mt-4 p-6 rounded-lg shadow-lg w-full all_data" style="background: rgba(0, 0, 0, 0.8); display:none">
+   <div class="flex flex-col gap-4" style="box-shadow: 
+    rgba(240, 46, 170, 0.4) 5px 5px, 
+    rgba(240, 46, 170, 0.3) 10px 10px, 
+    rgba(240, 46, 170, 0.2) 15px 15px, 
+    rgba(240, 46, 170, 0.1) 20px 20px, 
+    rgba(240, 46, 170, 0.05) 25px 25px, 
+    rgba(240, 46, 170, 0.4) -5px 5px, 
+    rgba(240, 46, 170, 0.3) -10px 10px, 
+    rgba(240, 46, 170, 0.2) -15px 15px, 
+    rgba(240, 46, 170, 0.1) -20px 20px, 
+    rgba(240, 46, 170, 0.05) -25px 25px;
+    padding: 10px;">
+  <div class="flex flex-col sm:flex-row gap-4">
+    <div class="w-full sm:w-1/3">
+      <label for="filter-gender" class="text-base font-semibold block mb-1 text-white">เพศ</label>
+      <select id="filter-gender" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+        <option value="">ทั้งหมด</option>
+        <option value="male">ชาย</option>
+        <option value="female">หญิง</option>
+        <option value="other">อื่นๆ</option>
+      </select>
+    </div>
+    <div class="w-full sm:w-1/3">
+      <label for="filter-reply-count" class="text-base font-semibold block mb-1 text-white">ตอบกลับขั้นต่ำ</label>
+      <input id="filter-reply-count" type="number" placeholder="เช่น 5" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+    </div>
+    <div class="w-full sm:w-1/3">
+      <label for="filter-reaction-count" class="text-base font-semibold block mb-1 text-white">แสดงความรู้สึกขั้นต่ำ</label>
+      <input id="filter-reaction-count" type="number" placeholder="เช่น 10" class="block w-full px-3 py-2 border border-gray-700 rounded-md focus:ring-2 focus:ring-blue-500 bg-black bg-opacity-70 text-gray-300">
+    </div>
+  </div>
+  
+
+<div class="text-center mt-4">
+            <button id="apply-filter" class="btn rounded-full bg-blue-600 px-5 py-2 text-sm font-medium text-white hover:bg-blue-800"><i class="fas fa-filter mr-2"></i> คลิกเพื่อกรองข้อมูล</button>
+            <button id="reset-filter" class="btn rounded-full bg-gray-600 px-5 py-2 text-sm font-medium text-white hover:bg-gray-800 ml-2">รีเซ็ต</button>
+          </div>
+		  
+		  
+      
+     </div>
+
+      <!-- ตารางแสดงข้อมูลคอมเมนต์ -->
+      <div class="overflow-auto mt-6">
+        <center>
+          <div id="loading-spinner2" class="hidden flex items-center justify-center mt-4">
+            <img src="loading.gif" alt="Loading..." style="width: 100px;">
+            <span id="loading-text" class="ml-4 text-white text-lg font-semibold">กำลังโหลดข้อมูล...</span>
+          </div>
+        </center>
+        <table id="data-table-comments" class="display w-full table-auto border-collapse rounded-lg text-white bg-gray-900 bg-opacity-80 shadow-md text-sm">
+          <thead class="bg-gray-800 text-white text-[11px]">
+            <tr>
+              <th class="px-3 py-2" style="width:250px;">Comment ID</th>
+              <th class="px-3 py-2">Account ID</th>
+              <th class="px-3 py-2">ชื่อผู้แสดงความคิดเห็น</th>
+              <th class="px-3 py-2">เพศ</th>
+              <th class="px-3 py-2">เวลาที่แสดงความคิดเห็น</th>
+              <th class="px-3 py-2">จำนวนตอบกลับคอมเมนต์</th>
+              <th class="px-3 py-2">จำนวนแสดงความรู้สึก</th>
+              <th class="px-3 py-2">ข้อความคอมเมนต์ล่าสุด</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- ข้อมูลจะถูกเติมมาจาก JavaScript -->
+          </tbody>
+        </table>
+      </div>
+	   </div>
+    </div>
+  </div>

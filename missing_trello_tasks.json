@@ -1,0 +1,75 @@
+{
+  "crews": {
+    "TechTeam3": {
+      "lead": "TechTeam3 Lead",
+      "color": "orange",
+      "tasks": [
+        { "name": "Write unit tests for core components", "due": "2025-04-03T12:00:00+07:00", "list": "Backlog" },
+        { "name": "Achieve >90% test coverage for backend", "due": "2025-04-03T18:00:00+07:00", "list": "Backlog" },
+        { "name": "Create performance testing suite (k6)", "due": "2025-04-04T08:00:00+07:00", "list": "Backlog" },
+        { "name": "Load testing for API endpoints", "due": "2025-04-04T10:00:00+07:00", "list": "Backlog" },
+        { "name": "Mobile E2E tests (Playwright)", "due": "2025-04-04T12:00:00+07:00", "list": "Backlog" }
+      ]
+    },
+    "Tech_Integration": {
+      "lead": "Tech-integration",
+      "color": "pink",
+      "tasks": [
+        { "name": "API versioning strategy (v1 prefix)", "due": "2025-04-03T08:00:00+07:00", "list": "Backlog" },
+        { "name": "Standardize error response format (JSON schema)", "due": "2025-04-03T10:00:00+07:00", "list": "Backlog" },
+        { "name": "Health check endpoints for all services", "due": "2025-04-03T12:00:00+07:00", "list": "Backlog" },
+        { "name": "Implement circuit breaker pattern (Opossum)", "due": "2025-04-03T14:00:00+07:00", "list": "Backlog" }
+      ]
+    },
+    "TechDocs": {
+      "lead": "Tech-docs",
+      "color": "lime",
+      "tasks": [
+        { "name": "Write production deployment guide", "due": "2025-04-04T06:00:00+07:00", "list": "Backlog" },
+        { "name": "Write troubleshooting guide (common issues)", "due": "2025-04-04T08:00:00+07:00", "list": "Backlog" },
+        { "name": "Create changelog template & maintain", "due": "2025-04-04T02:00:00+07:00", "list": "Backlog" },
+        { "name": "Generate API reference from OpenAPI specs", "due": "2025-04-04T04:00:00+07:00", "list": "Backlog" },
+        { "name": "Write user onboarding tutorial (step-by-step)", "due": "2025-04-04T10:00:00+07:00", "list": "Backlog" },
+        { "name": "Document CI/CD pipeline flow", "due": "2025-04-04T12:00:00+07:00", "list": "Backlog" }
+      ]
+    },
+    "TechDevOps": {
+      "lead": "Tech-devops",
+      "color": "teal",
+      "tasks": [
+        { "name": "Setup Prometheus + Grafana monitoring", "due": "2025-04-03T10:00:00+07:00", "list": "Backlog" },
+        { "name": "Configure log aggregation (ELK or Loki)", "due": "2025-04-03T12:00:00+07:00", "list": "Backlog" },
+        { "name": "Setup alerting rules (Slack/Telegram)", "due": "2025-04-03T14:00:00+07:00", "list": "Backlog" },
+        { "name": "Create backup verification script (test restore)", "due": "2025-04-03T16:00:00+07:00", "list": "Backlog" },
+        { "name": "Prepare production rollback scripts", "due": "2025-04-03T18:00:00+07:00", "list": "Backlog" }
+      ]
+    },
+    "FreelanceLead": {
+      "lead": "freelance-lead",
+      "color": "sky",
+      "tasks": [
+        { "name": "Create daily status report template", "due": "2025-04-02T02:00:00+07:00", "list": "Backlog" },
+        { "name": "Setup Telegram bot for sprint alerts", "due": "2025-04-02T04:00:00+07:00", "list": "Backlog" },
+        { "name": "Coordinate shift handover schedule", "due": "2025-04-02T06:00:00+07:00", "list": "Backlog" },
+        { "name": "Manage stakeholder communications", "due": "2025-04-02T08:00:00+07:00", "list": "Backlog" },
+        { "name": "Compile final sprint summary report", "due": "2025-04-04T18:00:00+07:00", "list": "Backlog" }
+      ]
+    },
+    "Infrastructure": {
+      "lead": "TechTeam1",
+      "color": "orange",
+      "tasks": [
+        { "name": "Setup husky git hooks for lint-staged", "due": "2025-04-02T05:00:00+07:00", "list": "Backlog" },
+        { "name": "Configure commitlint for conventional commits", "due": "2025-04-02T05:30:00+07:00", "list": "Backlog" },
+        { "name": "Add CI pipeline for PR checks (lint, test)", "due": "2025-04-02T07:00:00+07:00", "list": "Backlog" },
+        { "name": "Setup code coverage reporting in CI", "due": "2025-04-02T08:00:00+07:00", "list": "Backlog" },
+        { "name": "Add Docker multi-stage build for production", "due": "2025-04-02T09:00:00+07:00", "list": "Backlog" },
+        { "name": "Create health check endpoint in Next.js", "due": "2025-04-02T10:00:00+07:00", "list": "Backlog" },
+        { "name": "Setup environment-specific configs (dev, staging, prod)", "due": "2025-04-02T11:00:00+07:00", "list": "Backlog" },
+        { "name": "Configure PM2 ecosystem file (cluster mode)", "due": "2025-04-02T12:00:00+07:00", "list": "Backlog" },
+        { "name": "Write PowerShell module for common deploy tasks", "due": "2025-04-03T06:00:00+07:00", "list": "Backlog" },
+        { "name": "Add automated DB migration script", "due": "2025-04-03T08:00:00+07:00", "list": "Backlog" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+.newsletter {
+  padding: calc(3 * var(--spacing-unit));
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.75rem;
+  margin-bottom: var(--spacing-unit);
+}
+
+.description {
+  margin-bottom: calc(2 * var(--spacing-unit));
+  opacity: 0.9;
+}
+
+.form {
+  display: flex;
+  gap: var(--spacing-unit);
+}
+
+.input {
+  flex: 1;
+  padding: var(--spacing-unit);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 4px;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.9);
+}
+
+.input:focus {
+  outline: none;
+  border-color: white;
+}
+
+.button {
+  padding: var(--spacing-unit) calc(2 * var(--spacing-unit));
+  background-color: white;
+  color: var(--primary-color);
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #f0f0f0;
+}

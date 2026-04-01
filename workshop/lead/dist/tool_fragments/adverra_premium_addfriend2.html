@@ -1,0 +1,207 @@
+
+    <title>เพิ่มเพื่อนอัตโนมัติด้วย ID</title>
+
+<div id="content">
+    <div class="relative px-3 py-10">
+        <div class="container px-3 glass-effect" style="padding:10px;">
+            <div class="flex items-start">
+                <div class="flex-grow-1 flex w-full flex-wrap overflow-hidden rounded-lg border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950 lg:flex-nowrap xl:max-h-[calc(1000vh-theme(space.52))]">
+
+                    <!-- Left Column -->
+                    <div class="w-full border-b border-slate-200 dark:border-slate-800 lg:w-2/5 lg:border-b-0 lg:border-e">
+                        <div class="h-full overflow-auto p-7 scrollbar-thin scrollbar-track-slate-200 scrollbar-thumb-slate-600 dark:scrollbar-track-slate-800">
+                            <center>
+                                <h3 class="mb-3 text-4xl font-bold text-slate-700 dark:text-white" style="font-size:20px;">
+                                    เพิ่มเพื่อนอัตโนมัติด้วย ID
+                                    <br>
+                                    <a href="https://www.youtube.com/watch?v=J9HTDhUmiWs" target="_blank" class="text-blue-600 dark:text-blue-400" style="font-size:16px;">(คลิกดูวิดีโอสอน)</a>
+                                </h3>
+                                <p class="mb-5 text-slate-500 dark:text-slate-400">ใส่ข้อมูลด้านล่างเพื่อเริ่มกระบวนการเพิ่มเพื่อน</p>
+                            </center>
+
+                            <div>
+                                <div class="py-2">
+                                    <label for="adverra_premium_addfriend_data" class="mb-2 text-sm font-bold text-slate-600 dark:text-slate-200">
+                                        ใส่ Account ID ที่จะเพิ่มเพื่อน 1 บรรทัดต่อ 1 รายการ
+                                    </label>
+                                    <textarea id="adverra_premium_addfriend_data" class="h-44 w-full rounded-md border-slate-200 bg-white py-2 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200" placeholder="กรอก ID ที่ต้องการ"></textarea>
+                                </div>
+                                <div class="py-2">
+                                    <label for="adverra_premium_addfriend_delay_min" class="text-sm font-bold text-slate-600 dark:text-slate-200">สุ่มหน่วงเวลา (วินาที)</label>
+                                    <div class="flex items-center gap-2">
+                                        <input id="adverra_premium_addfriend_delay_min" type="number" value="100" class="w-full rounded-md border-slate-200 bg-white py-2 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200" placeholder="เวลาน้อยสุด">
+                                        <input id="adverra_premium_addfriend_delay_max" type="number" value="120" class="w-full rounded-md border-slate-200 bg-white py-2 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200" placeholder="เวลามากสุด">
+                                    </div>
+                                </div>
+                                <div class="py-2">
+                                    <label for="adverra_premium_addfriend_pause" class="text-sm font-bold text-slate-600 dark:text-slate-200">ตั้งค่าการพักเพื่อป้องกันการบล็อก</label>
+                                    <select id="adverra_premium_addfriend_pause" class="w-full rounded-md border-slate-200 bg-white py-2 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200">
+                                        <option value="0-0">ไม่พัก (ไม่แนะนำ)</option>
+										     <option value="20-5">20 คน พัก 5 นาที</option>
+                                        <option value="50-1">50 คน พัก 1 นาที</option>
+										
+                                        <option value="50-5" selected>50 คน พัก 5 นาที</option>
+                                        <option value="100-5">100 คน พัก 5 นาที</option>
+                                        <option value="100-10">100 คน พัก 10 นาที</option>
+                                        <option value="150-10">150 คน พัก 10 นาที</option>
+                                        <option value="200-15">200 คน พัก 15 นาที</option>
+                                    </select>
+                                </div>
+                                <div class="py-2">
+                                    <button typeaccount="premium" id="adverra_premium_addfriend" class="adverra_premium_addfriend_play green rounded-full bg-green-600 px-5 py-2 text-sm font-medium text-white hover:bg-green-800 w-full btn green rounded-full" onclick="adverra_premium_addfriend()">
+                                        เริ่มส่งคำขอเพื่อน
+                                    </button>
+                                    <button id="adverra_premium_addfriend_next" typeaccount="premium_next" class="adverra_premium_addfriend_next green rounded-full bg-green-600 px-5 py-2 text-sm font-medium text-white hover:bg-green-800 hidden w-full btn green rounded-full" onclick="adverra_premium_addfriend_next()">
+                                        เริ่มส่งคำขอเพื่อน ต่อไป..
+                                    </button>
+                                    <button typeaccount="premium_stop" id="adverra_premium_addfriend_stop" class="adverra_premium_addfriend_stop red rounded-full bg-red-600 px-5 py-2 text-sm font-medium text-white hover:bg-red-800 hidden w-full btn green rounded-full" onclick="localStorage.setItem('adverra_premium_addfriend_stop', '1')">
+                                        หยุดชั่วคราว
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="w-full lg:w-3/5 mx-auto p-6">
+                        <div class="flex items-center justify-center text-center">
+                            <div class="w-full bg-gray-800 p-6 rounded-lg">
+                                <div class="app-todo">
+                                    <div class="w-full mt-2 bg-gray-800 p-4 rounded">
+                                        <div class="app-wrapperxx">
+                                            <div class="adverra_premium_addfriend_time hidden">
+                                                <span class="text-2xl text-white">
+                                                    กำลังเพิ่มเพื่อน รอเพิ่มคนต่อไปในอีก 
+                                                    <a class="adverra_premium_addfriend_settimeout btn-pink pulse text-white text-xl overflow-hidden"></a>
+                                                    <span class="adverra_premium_addfriend_bit"></span>
+                                                </span>
+                                            </div>
+                                            <div class="adverra_premium_addfriend_stop_text btn-pink pulse text-white text-xl overflow-hidden" style="display:none;">
+                                                <span class="text-xl text-white">
+                                                    ระบบหยุดไว้ชั่วคราว หากต้องการให้ทำต่อ ให้กดปุ่มสีเขียว
+                                                </span>
+                                            </div>
+                                            
+                                            <div class="progressbar mt-2" id="adverra_premium_addfriend_progress" data-perc="" style="display:none;">
+                                                <div class="adverra_premium_addfriend_bar bar color3">
+                                                    <span></span>
+                                                </div>
+                                                <div class="label">
+                                                    <span></span>
+                                                </div>
+                                            </div>
+											
+											
+											<div class="adverra_premium_addfriend_status_sf" style="display:none;">
+                                                <button class="inline-flex items-center rounded bg-green-600 px-5 py-2 text-sm font-medium text-white transition-all hover:bg-green-800 rounded-full" style="font-weight:bold">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                                    </svg>
+                                                    ผ่าน (<span class="adverra_premium_addfriend_success text-lg ml-2">0</span>)
+                                                </button>
+                                                <button class="inline-flex items-center rounded bg-red-600 px-5 py-2 text-sm font-medium text-white transition-all hover:bg-rose-800 rounded-full" style="font-weight:bold">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                                                    </svg>
+                                                    ไม่ผ่าน (<span class="adverra_premium_addfriend_error text-lg ml-2">0</span>)
+                                                </button>
+                                            </div>
+                                            <div class="card bg-white shadow-md rounded-lg mt-6">
+                                                <div class="card-content p-4">
+                                                    <div class="todo-header mb-4">
+                                                        <span class="text-headx text-2xl text-black flex">
+                                                            <svg style="margin-top:7px;" class="mr-2 text-3xl" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                                                                <path d="M15 14C17.7614 14 20 16.2386 20 19C20 19.5523 19.5523 20 19 20H5C4.44772 20 4 19.5523 4 19C4 16.2386 6.23858 14 9 14H15ZM12 2C14.2091 2 16 3.79086 16 6C16 8.20914 14.2091 10 12 10C9.79086 10 8 8.20914 8 6C8 3.79086 9.79086 2 12 2Z" />
+                                                            </svg>
+                                                            รายงานเพิ่มเพื่อนอัตโนมัติ
+                                                        </span>
+                                                    </div>
+                                                    <ul class="collection todo-collection space-y-4" id="adverra_premium_addfriend_report">
+    <li class="flex items-center text-gray-600">
+        <svg class="mr-2 text-lg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M19 11H7.83L13.42 5.41L12 4L4 12L12 20L13.41 18.59L7.83 13H19V11Z" />
+        </svg>
+        <p class="text-lg">กรอกข้อมูลด้านซ้ายแล้วกดปุ่มสีเขียวเพื่อเริ่มทำงาน</p>
+    </li>
+    <li class="text-lg text-black" style="text-align:left; font-size:14px;">
+        <strong>การใช้งาน เพิ่มเพื่อนอัตโนมัติด้วย ID:</strong><br>
+        การเพิ่มเพื่อนอัตโนมัติด้วย ID คือการส่งคำขอไปหาคนที่ต้องการเป็นเพื่อน ซึ่งเขาจะรับหรือไม่รับเราเป็นเพื่อนก็อีกเรื่องนึงครับ เราไม่สามารถไปบังคับเขาได้ โดยคุณสามารถเอา ID Account จากฟังชันต่างๆ เช่น<br>
+        <a href="#adverra_premium_get_comments" target="_blank" class="text-red-500 underline">ดึงข้อมูลคอมเมนต์ในโพสต์ วิดีโอ Live Reels ของ แฟนเพจ, กลุ่ม และโปรไฟล์</a><br>
+        <a href="#adverra_premium_shareposts2" target="_blank" class="text-red-500 underline">ดึงข้อมูลแชร์ในโพสต์ (เช่น วิดีโอ Live, Reels) ของแฟนเพจ, กลุ่ม หรือโปรไฟล์</a><br>
+        <a href="#adverra_premium_get_membergroup" target="_blank" class="text-red-500 underline">ดึงข้อมูลสมาชิกจากกลุ่ม</a><br>
+		<a href="#adverra_premium_get_reaction" target="_blank" class="text-red-500 underline">ดึงข้อมูลคนกด Reaction จากโพส</a><br>
+		<a href="#adverra_premium_get_inbox" target="_blank" class="text-red-500 underline">ดึงข้อมูลลูกค้าที่ inbox ในแฟนเพจ</a><br>
+    </li>
+    <li class="text-lg text-black" style="text-align:left; font-size:14px;">
+        <strong>ขั้นตอนการใช้งาน:</strong>
+        <div class="steps-container" style="margin-top: 10px;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 1:</h4>
+                <p>เตรียมรายการ ID Account ที่ต้องการเพิ่มเป็นเพื่อน โดยคัดลอกจากฟังก์ชัน เช่น <em>ดึงข้อมูลคอมเม้น</em>, <em>ดึงข้อมูลแชร์โพส</em> หรือ <em>ดึงข้อมูลเพื่อนของเพื่อน</em></p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 2:</h4>
+                <p>นำ ID ที่ได้มาใส่ในช่อง <em>"ใส่ Account ID ที่จะเพิ่มเพื่อน 1 บรรทัดต่อ 1 รายการ"</em> ทางด้านซ้าย โดยใส่ 1 ID ต่อ 1 บรรทัด</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 3:</h4>
+                <p>ตั้งค่า <em>"สุ่มหน่วงเวลา (วินาที)"</em> โดยแนะนำให้ใช้ค่าเริ่มต้นคือ 100-120 วินาที เพื่อเลียนแบบพฤติกรรมมนุษย์และป้องกันการถูกบล็อก</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 4:</h4>
+                <p>เลือก <em>"ตั้งค่าการพักเพื่อป้องกันการบล็อก"</em> เช่น "50 คน พัก 5 นาที" เพื่อลดความเสี่ยงจากการถูก Facebook จำกัดการใช้งาน</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 5:</h4>
+                <p>กดปุ่ม <em>"เริ่มส่งคำขอเพื่อน"</em> สีเขียวเพื่อเริ่มกระบวนการ ระบบจะส่งคำขอเพื่อนตามลำดับและพักตามที่ตั้งค่าไว้</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 6:</h4>
+                <p>ตรวจสอบผลลัพธ์ในส่วน <em>"รายงานเพิ่มเพื่อนอัตโนมัติ"</em> ด้านขวา เพื่อดูว่าส่งคำขอสำเร็จหรือมีข้อผิดพลาดใดบ้าง</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 7:</h4>
+                <p>หากต้องการหยุดชั่วคราว ให้กดปุ่ม <em>"หยุดชั่วคราว"</em> และกด <em>"เริ่มส่งคำขอเพื่อน ต่อไป.."</em> เพื่อดำเนินการต่อ</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 8:</h4>
+                <p>เมื่อครบจำนวนคำขอทั้งหมด ระบบจะแจ้งเตือนว่าเสร็จสิ้น แนะนำให้รอ 2-3 วันเพื่อให้ผู้รับยอมรับคำขอ</p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>ขั้นตอนที่ 9 (ตัวเลือก):</h4>
+                <p>หากถึงขีดจำกัด 1000 คำขอที่รอดำเนินการ ให้ไปยกเลิกคำขอที่ส่งไปก่อน โดยใช้ฟังก์ชัน <a href="#adverra_premium_cancel_all_friend_requests" target="_blank" class="text-red-500 underline">ยกเลิกที่คุณส่งคำขอเพื่อนทั้งหมด</a></p>
+            </div>
+            <hr class="step-divider" style="border: 0; border-top: 1px solid #ccc; margin: 10px 0;">
+            <div class="step">
+                <h4>หมายเหตุ:</h4>
+                <ul style="padding-left: 20px; list-style-type: disc;">
+                    <li>แนะนำให้เพิ่มเพื่อนวันละ 400-500 คนก่อน แล้วรอ 2-3 วันให้เขารับคำขอ เพื่อป้องกันการถูกบล็อก</li>
+                    <li>หากคำขอที่ส่งไปครบ 1000 รายการและยังไม่ถูกรับ Facebook จะจำกัดการส่งคำขอเพิ่ม ต้องลบคำขอเก่าก่อน</li>
+                    <li>ระบบนี้ใช้ได้กับ ID ของบุคคลทั่วไปเท่านั้น ไม่สามารถเพิ่มเพื่อนในนามแฟนเพจได้</li>
+                </ul>
+            </div>
+        </div>
+    </li>
+</ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

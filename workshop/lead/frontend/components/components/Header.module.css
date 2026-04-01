@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-unit) calc(2 * var(--spacing-unit));
+  background-color: var(--bg-color);
+  border-bottom: 1px solid #eaeaea;
+  font-family: var(--font-family);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+.nav {
+  display: flex;
+  gap: var(--spacing-unit);
+}
+
+.navItem {
+  color: var(--text-color);
+  text-decoration: none;
+  padding: var(--spacing-unit);
+}
+
+.navItem:hover {
+  color: var(--primary-color);
+}

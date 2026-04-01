@@ -1,0 +1,22 @@
+{
+  "name": "facebook-automation-backend",
+  "version": "1.0.0",
+  "description": "Facebook Automation Backend with Database Support",
+  "main": "db.js",
+  "scripts": {
+    "seed": "node seed_data.js",
+    "migrate": "node -e \"require('./db').connect().then(() => require('fs').readFileSync('./backend/schema.sql','utf8').split(';').forEach(sql=>sql.trim()&&require('./db').run(sql))).finally(()=>require('./db').close())\"",
+    "test": "node test-sentiment.js",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@faker-js/faker": "^8.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "pg": "^8.11.0",
+    "sqlite3": "^5.1.6"
+  }
+}

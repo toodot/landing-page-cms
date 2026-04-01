@@ -1,0 +1,99 @@
+
+    <title>ดึงข้อมูล Feed</title>
+
+    <div id="content" class="">
+        <div class="relative px-8 py-10 w-full max-w-5xl mx-auto">
+            <h2 class="text-2xl font-bold text-center mb-6 head_text" style="color:#FFFFFF;">
+                ดึงข้อมูล Feed
+            </h2>
+
+            <div class="rounded-lg p-6 glassmorphism shadow-2xl max-w-md mx-auto">
+                <select id="page-type" class="block w-full px-3 py-2 mb-3 border border-gray-700 rounded-md bg-black bg-opacity-70 text-gray-200">
+                    <option value="fanpage">แฟนเพจ</option>
+                    <option value="group">กลุ่ม</option>
+                </select>
+                <input id="target-id" type="text" placeholder="ใส่ ID กลุ่ม, โปรไฟล์ หรือแฟนเพจ" class="block w-full px-3 py-2 mb-3 border border-gray-700 rounded-md bg-black bg-opacity-70 text-gray-200">
+                <input id="post-limit" type="number" placeholder="จำกัดจำนวนโพสต์ (เช่น 50)" value="1000" class="block w-full px-3 py-2 mb-3 border border-gray-700 rounded-md bg-black bg-opacity-70 text-gray-200">
+                <p class="text-base mb-3" style="color:#FFFFFF">
+                    กดปุ่มด้านล่างเพื่อดึงข้อมูล Feed จาก ID ที่ระบุ
+                </p>
+                <div class="text-center mt-4">
+                    <button id="fetch-feed" class="btn rounded-full bg-green-600 px-5 py-2 text-sm font-medium text-white hover:bg-green-800">
+                        <i class="fas fa-download mr-2"></i>
+                        <span id="text_button_start">เริ่มดึงข้อมูล Feed</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="glassmorphism mt-4 p-6 rounded-lg shadow-lg w-full all_data" style="background: rgba(0,0,0,0.8); display:none">
+                <div style="box-shadow: rgba(240,46,170,0.4) 5px 5px, rgba(240,46,170,0.3) 10px 10px, rgba(240,46,170,0.2) 15px 15px, rgba(240,46,170,0.1) 20px 20px, rgba(240,46,170,0.05) 25px 25px; padding:10px;">
+                    <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+                        <div style="flex:1; min-width: 200px;">
+                            <label for="filter-likes" class="text-base font-semibold block mb-1">จำนวนไลค์ขั้นต่ำ</label>
+                            <input id="filter-likes" type="number" placeholder="เช่น 50" class="block w-full px-3 py-2 border border-gray-700 rounded-md bg-black bg-opacity-70 text-gray-200">
+                        </div>
+                        <div style="flex:1; min-width: 200px;">
+                            <label for="filter-comments" class="text-base font-semibold block mb-1">จำนวนคอมเมนต์ขั้นต่ำ</label>
+                            <input id="filter-comments" type="number" placeholder="เช่น 100" class="block w-full px-3 py-2 border border-gray-700 rounded-md bg-black bg-opacity-70 text-gray-200">
+                        </div>
+                    </div>
+                    <div style="text-align: center; margin-top: 1rem;">
+                        <button id="apply-filter" class="btn rounded-full bg-blue-600 px-5 py-2 text-sm font-medium text-white hover:bg-blue-800">
+                            <i class="fas fa-filter mr-2"></i> คลิกเพื่อกรองข้อมูล
+                        </button>
+                        <button id="reset-filter" class="btn rounded-full bg-gray-600 px-5 py-2 text-sm font-medium text-white hover:bg-gray-800 ml-2">
+                            รีเซ็ต
+                        </button>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: 20px;">
+                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px;">
+                        <button id="fetch-post-id-selected" class="btn rounded bg-blue-600 px-5 py-2 text-sm font-medium text-white hover:bg-blue-800">
+                            <i class="fas fa-check-square mr-2"></i> ดึง ID โพสต์จากที่เลือก (<span class="post-id-selected-count">0</span>)
+                        </button>
+						  <button id="fetch-poster-id-selected" class="btn rounded bg-blue-600 px-5 py-2 text-sm font-medium text-white hover:bg-blue-800" style="display: none;">
+                            <i class="fas fa-user mr-2"></i> ดึง ID คนโพสต์จากที่เลือก(<span class="post-id-selected-count">0</span>)
+                        </button>
+						
+                        <button id="fetch-post-id" class="btn rounded bg-green-600 px-5 py-2 text-sm font-medium text-white hover:bg-green-800">
+                            <i class="fas fa-id-card mr-2"></i> ดึง ID โพสต์ (<span id="post-id-count">0</span>)
+                        </button>
+                      
+                        <button id="export-data" class="btn rounded bg-green-600 px-5 py-2 text-sm font-medium text-white hover:bg-green-800">
+                            <i class="fas fa-file-excel mr-2"></i> Export ข้อมูล (<span id="export-count">0</span>)
+                        </button>
+                    </div>
+                </div>
+                <center>
+                    <div id="loading-spinners" class="flex items-center justify-center mt-4" style="display:none">
+                        <img src="loading.gif" alt="Loading..." style="width: 100px;">
+                    </div>
+                    <span id="loading-text" class="ml-4 text-lg font-semibold" style="color:#FFFFFF">กำลังโหลดข้อมูล...</span>
+                </center>
+                <div class="overflow-auto mt-6">
+                    <table id="data-table-feed" class="display w-full table-auto border-collapse rounded-lg bg-gray-900 bg-opacity-80 shadow-md text-sm" style="margin-top: 1rem;">
+                        <thead class="bg-gray-800 text-white text-[11px]">
+                            <tr>
+                                <th style="width: 40px;"></th>
+                                <th>โพสต์ ID</th>
+                                <th>ID Account คนโพส</th>
+                                <th>จำนวนไลค์</th>
+                                <th>จำนวนคอมเมนต์</th>
+                                <th>วันที่โพสต์</th>
+                                <th>ข้อความ</th>
+                                <th>URL Image</th>
+                                <th>ลิงก์</th>
+                                <th>คนโพสต์</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+  

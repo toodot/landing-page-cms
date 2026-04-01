@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: sans-serif; }
+
+.app { display: flex; flex-direction: column; height: 100vh; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #333;
+  color: white;
+}
+header h1 { margin: 0; font-size: 1.2rem; }
+.actions button, .actions label {
+  background: #007bff; color: white; border: none; padding: 6px 12px; margin-left: 8px; border-radius: 4px; cursor: pointer;
+}
+.actions label { display: inline-block; }
+.actions button:disabled { background: #ccc; }
+
+.main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.palette {
+  width: 200px;
+  background: #f4f4f4;
+  border-right: 1px solid #ddd;
+  padding: 10px;
+  overflow-y: auto;
+}
+.palette h3 { margin-top: 0; }
+
+.properties {
+  width: 250px;
+  background: #f4f4f4;
+  border-left: 1px solid #ddd;
+  padding: 10px;
+  overflow-y: auto;
+}
+.properties h3 { margin-top: 0; }
+.prop-fields > div { margin-bottom: 10px; }
+.prop-fields label { display: block; margin-bottom: 4px; font-weight: bold; font-size: 0.9rem; }
+.prop-fields input, .prop-fields textarea { width: 100%; padding: 4px; border: 1px solid #ccc; border-radius: 2px; }
+
+.trash-bin {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+}
+.trash-bin ul { margin: 0; padding: 0; }
+.trash-bin li { background: white; padding: 4px 8px; margin: 2px 0; border-radius: 2px; }
+.trash-bin button { background: #dc3545; color: white; border: none; padding: 2px 8px; border-radius: 2px; cursor: pointer; }

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "AdFaceBook",
+  "version": "1.0.0",
+  "description": "Facebook Automation Suite - 25+ tools for managing Facebook pages, groups, and interactions",
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "scripting",
+    "webRequest",
+    "webRequestBlocking"
+  ],
+  "host_permissions": [
+    "*://*.facebook.com/*",
+    "http://localhost:3000/*",
+    "https://localhost:3000/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
